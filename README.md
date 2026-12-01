@@ -2,4 +2,4 @@
 tool for extract data from backup
 
 
-dependeces: cryptography zstandard
+dependeces: cryptography, zstandard
